@@ -3,7 +3,7 @@ package JavaPractice.Interview.B21thNov26;
 import org.testng.annotations.Test;
 
 public class countf2 {
-    @Test
+    @Test(groups = "regression")
     public  void Main() {
         String str = "My name is don";
         int[] freq = new int[256];

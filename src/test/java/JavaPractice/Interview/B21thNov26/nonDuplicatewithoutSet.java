@@ -3,7 +3,7 @@ package JavaPractice.Interview.B21thNov26;
 import org.testng.annotations.Test;
 
 public class nonDuplicatewithoutSet {
-    @Test
+    @Test(groups = "regression")
     public  void Main() {
         String str = "Babasaheb";
         for (int i = 0; i < str.length(); i++) {

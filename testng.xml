@@ -1,12 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="JavaProgram Suite">
+<suite name="JavaProgram Suite" parallel="tests" thread-count="5">
     <listeners>
         <listener class-name="JavaPractice.Interview.B21thNov26.TestRunListener"/>
     </listeners>
+
     <test name="B21thNov26 Tests">
+<!--        group should be inside <test> tag-->
+
+        <groups>
+            <run>
+                <include name="Sanity"/>
+                <include name="regression"/>
+            </run>
+        </groups>
         <packages>
             <package name="JavaPractice.Interview.B21thNov26"/>
+            <package name="JavaPractice.Interview"/>
         </packages>
     </test>
 </suite>

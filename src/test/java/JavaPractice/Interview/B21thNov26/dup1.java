@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 import java.util.TreeSet;
 
 public class dup1 {
-    @Test
+    @Test(groups = "Sanity")
     public void Main(){
         String str="babasaheb";
         TreeSet<Character>set=new TreeSet<>();
